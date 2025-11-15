@@ -32,7 +32,6 @@
     principal
     uint
 )
-
 ;; Read-only functions
 (define-read-only (get-worker-info (worker principal))
     (map-get? gig-workers worker)
