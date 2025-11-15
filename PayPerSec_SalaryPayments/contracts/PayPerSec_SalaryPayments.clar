@@ -207,7 +207,6 @@
         (ok true)
     )
 )
-
 ;; Admin function to unpause contract
 (define-public (unpause-contract)
     (begin
