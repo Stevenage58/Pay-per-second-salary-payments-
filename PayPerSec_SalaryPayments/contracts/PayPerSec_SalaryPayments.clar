@@ -129,7 +129,6 @@
         (ok earned-amount)
     )
 )
-
 ;; Employer updates worker's rate
 (define-public (update-worker-rate (worker principal) (new-rate uint) (current-timestamp uint))
     (let
