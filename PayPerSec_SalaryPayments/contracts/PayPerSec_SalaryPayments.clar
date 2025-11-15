@@ -96,7 +96,6 @@
         (ok true)
     )
 )
-
 ;; Worker withdraws earned salary
 (define-public (withdraw-salary (current-timestamp uint))
     (let
