@@ -65,7 +65,6 @@
 )
 
 ;; Public functions
-
 ;; Employer deposits funds
 (define-public (deposit-funds (amount uint))
     (let
