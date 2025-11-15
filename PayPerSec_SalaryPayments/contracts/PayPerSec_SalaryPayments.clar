@@ -169,7 +169,6 @@
         (ok true)
     )
 )
-
 ;; Employer reactivates a worker
 (define-public (reactivate-worker (worker principal) (restart-timestamp uint))
     (let
