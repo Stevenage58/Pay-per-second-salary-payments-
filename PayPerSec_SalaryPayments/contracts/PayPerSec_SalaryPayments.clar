@@ -77,7 +77,6 @@
         (ok true)
     )
 )
-
 ;; Employer registers a gig worker
 (define-public (register-worker (worker principal) (rate-per-second uint) (start-timestamp uint))
     (begin
