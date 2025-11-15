@@ -184,7 +184,6 @@
         (ok true)
     )
 )
-
 ;; Employer withdraws unused funds
 (define-public (withdraw-employer-funds (amount uint))
     (let
