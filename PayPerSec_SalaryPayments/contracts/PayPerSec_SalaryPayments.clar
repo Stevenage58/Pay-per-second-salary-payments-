@@ -56,7 +56,6 @@
         (err err-not-found)
     )
 )
-
 (define-read-only (get-available-earnings (worker principal) (current-timestamp uint))
     (calculate-earned-amount worker current-timestamp)
 )
