@@ -155,7 +155,6 @@
         (ok true)
     )
 )
-
 ;; Employer deactivates a worker
 (define-public (deactivate-worker (worker principal))
     (let
